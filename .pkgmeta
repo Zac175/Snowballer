@@ -1,0 +1,11 @@
+# Builds the Snowballer release zip (BigWigsMods/packager).
+# The repo's root is the addon's own folder.
+package-as: Snowballer
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+ignore:
+  - CHANGELOG.md
+  - README.md

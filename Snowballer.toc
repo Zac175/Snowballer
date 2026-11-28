@@ -1,0 +1,12 @@
+## Interface: 11509
+## Title: Snowballer
+## Notes: A Snowball button that only throws while you are in the air (Maexxna web wrap). Click the icon, or set a mouse button. /snowballer for the settings.
+## Author: Zac
+## X-Website: https://zacaddons.com/
+## Version: 1.0.0
+## SavedVariables: SnowballerDB
+## X-Category: Combat
+## OptionalDeps: LibSharedMedia-3.0
+
+Snowballer.lua
+Snowballer_UI.lua
