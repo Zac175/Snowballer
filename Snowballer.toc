@@ -4,6 +4,7 @@
 ## Author: Zac
 ## X-Website: https://zacaddons.com/
 ## Version: 1.0.0
+## IconTexture: Interface\Icons\INV_Ammo_Snowball
 ## SavedVariables: SnowballerDB
 ## X-Category: Combat
 ## OptionalDeps: LibSharedMedia-3.0
