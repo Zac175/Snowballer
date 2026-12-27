@@ -1,3 +1,6 @@
+v1.0.2
+- The settings window opens and closes with a smoother fade.
+
 v1.0.1
 - Now on CurseForge.
 
