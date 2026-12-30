@@ -4,7 +4,7 @@
 ## Author: Zac
 ## X-Website: https://zacaddons.com/
 ## X-Curse-Project-ID: 1838382
-## Version: 1.0.2
+## Version: 1.0.3
 ## IconTexture: Interface\Icons\INV_Ammo_Snowball
 ## SavedVariables: SnowballerDB
 ## X-Category: Combat

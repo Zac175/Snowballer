@@ -1,3 +1,6 @@
+v1.0.3
+- The note that Snowballer is standing down for ZacUI's own Snowball button shows once, not at every login.
+
 v1.0.2
 - The settings window opens and closes with a smoother fade.
 

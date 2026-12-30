@@ -301,7 +301,16 @@ local function ZacUIHasIt()
     if not (ok and c and c.enabled) then return false end
     if not toldZacUI then
         toldZacUI = true
-        Print("ZacUI's own Snowball button is on, so Snowballer is standing down on this character.")
+        -- said once per version (the first time after an install or an
+        -- update, on any character of the account), not at every login:
+        -- SnowballerDB.toldZacUIOn is the version it was last said on
+        local meta = (C_AddOns and C_AddOns.GetAddOnMetadata) or GetAddOnMetadata
+        local v = (meta and meta("Snowballer", "Version")) or "?"
+        local c = SB.Cfg()
+        if c.toldZacUIOn ~= v then
+            c.toldZacUIOn = v
+            Print("ZacUI's own Snowball button is on, so Snowballer is standing down on this character.")
+        end
     end
     return true
 end
